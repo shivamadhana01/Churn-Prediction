@@ -1,6 +1,6 @@
-NumPy
-Pandas
-Matplotlib
-Seaborn
-Scikit-learn
-Model-Selection
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+model-selection
